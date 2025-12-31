@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Left pane: RouteCards (30%) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerRouteCards"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintWidth_percent="0.3"/>
+
+    <!-- Right pane: Selected RouteCard details (70%) -->
+    <LinearLayout
+        android:id="@+id/layoutDetail"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        app:layout_constraintStart_toEndOf="@id/recyclerRouteCards"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Top info -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvDetailRouteCard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RouteCard: "
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvDetailPartId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Part ID: "
+            android:textSize="16sp"/>
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvDetailDrawingNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Drawing No: "
+            android:textSize="16sp"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- RecyclerView for operations -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerOperations"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

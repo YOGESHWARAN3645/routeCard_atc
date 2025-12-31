@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ThawingFormActivity">
+    <?xml version="1.0" encoding="utf-8"?>
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Header -->
+            <TextView
+                android:text="Thawing Record Form"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- Sl No -->
+            <EditText
+                android:hint="Sl. No."
+                android:inputType="number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Material Description -->
+            <EditText
+                android:hint="Material Description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Batch No -->
+            <EditText
+                android:hint="Batch No"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Available RT Life -->
+            <EditText
+                android:hint="Available RT Life (Hrs)"
+                android:inputType="numberDecimal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- SLE Date -->
+            <EditText
+                android:hint="SLE Date"
+                android:focusable="false"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- ANTE ROOM SECTION -->
+            <TextView
+                android:text="Ante Room Thawing (-20°C to 0°C)"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:hint="Start Date &amp; Time"
+                android:focusable="false"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:hint="End Date &amp; Time"
+                android:focusable="false"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:hint="Remarks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- RT THAWING SECTION -->
+            <TextView
+                android:text="Room Temperature (RT) Thawing"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:hint="Start Date &amp; Time"
+                android:focusable="false"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:hint="End Date &amp; Time"
+                android:focusable="false"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:hint="Remarks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- CHECKPOINTS (SINGLE LINE FOR BOTH) -->
+            <TextView
+                android:text="✔ Ensure material kept at ante room (0°C) for minimum 1 hour"
+                android:layout_marginTop="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="✔ Ensure material is free from moisture content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- VISUAL -->
+            <EditText
+                android:hint="Visual Observation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- DIGITAL SIGNATURE -->
+            <EditText
+                android:hint="Digital Sign (User Name)"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:hint="Date &amp; Time"
+                android:focusable="false"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- COMMENTS (Editable) -->
+            <EditText
+                android:hint="Comments (Editable)"
+                android:minLines="3"
+                android:gravity="top"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- SUBMIT BUTTON -->
+            <Button
+                android:text="Submit"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
